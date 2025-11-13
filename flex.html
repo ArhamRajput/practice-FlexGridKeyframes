@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .th {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+
+        .content {
+            display: flex;
+            gap: 90px;
+            padding: 30px;
+        }
+
+        .center {
+            display: flex;
+            gap: 90px;
+            padding: 10px;
+        }
+
+        .right {
+            display: flex;
+            gap: 90px;
+            padding: 30px;
+        }
+
+        .right a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .right .join-now {
+            text-align: center;
+            border-radius: 30px;
+            padding: 6px;
+            background-color: rgba(0, 0, 0, 0.2);
+            width: 60px;
+        }
+
+        .content a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .center a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .hero-content {
+            padding: 20px;
+            font-size: 25px;
+
+        }
+
+        .hero-content input {
+            border: none;
+            width: 230px;
+            padding: 10px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+        }
+
+        .hero-button {
+            border: none;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 50px;
+            padding: 10px;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            padding: 140px;
+            color: rgba(110, 108, 108, 0.541);
+            font-size: 60px;
+            background-color: rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            display: flex;
+            justify-content: space-around;
+            color: rgba(0, 0, 0, 0.7);
+            padding: 160px;
+        }
+
+        .section-2 {
+            display: flex;
+            padding: 40px 50px;
+            justify-content: space-around;
+        }
+
+        .sl {
+            width: 400px;
+            padding: 15px;
+            background-color: rgb(25, 38, 91);
+            color: white;
+        }
+
+        .sr {
+            /* border: 1px solid black; */
+            width: 450px;
+            padding: 10px;
+
+        }
+
+        .x-parent {
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            padding: 18px;
+        }
+
+        .x {
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 50%;
+            padding: 13px 16px;
+        }
+
+        .x-content {
+            padding: 10px;
+            font-size: small;
+        }
+
+        .sr span {
+            padding: 10px 40px;
+        }
+
+        .sec-img {
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            padding: 100px 10px;
+            font-size: 200px;
+            background-color: rgba(110, 108, 108, 0.541);
+        }
+
+        .sl-img-parent {
+            display: flex;
+            padding: 15px;
+            justify-content: space-evenly;
+        }
+
+        .sl-img {
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            background-color: rgb(122, 122, 122);
+        }
+
+        .star-parent {
+            display: flex;
+            gap: 100px;
+        }
+
+        .section-3 {
+            display: flex;
+            padding: 20px;
+            justify-content: space-around;
+        }
+
+        .intro {
+            padding: 50px 10px;
+            width: 200px;
+        }
+
+        .intro-cards {
+            padding: 20px 50px;
+        }
+
+        .intro-card2 {
+            padding: 20px 50px;
+        }
+
+        .card-align {
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .three-cards {
+            display: flex;
+            justify-content: center;
+            gap: 70px;
+        }
+
+        .flexpass {
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .cards-but {
+            padding: 10px;
+            border-radius: 30px;
+            border: none;
+            background-color: rgb(122, 122, 122);
+            ;
+        }
+
+        .money {
+            gap: 10px;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .money span {
+            font-size: 40px;
+            font-weight: 500;
+        }
+
+        .section-4 {
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.1);
+        }
+
+        .sec-4 {
+            padding: 120px;
+            width: 500px;
+        }
+
+        .section-4img {
+            width: 600px;
+            display: flex;
+            gap: 30px;
+            flex-direction: column;
+        }
+
+        .sec4-1img {
+            background-color: rgb(25, 38, 91);
+            color: white;
+            padding: 150px;
+            width: 100px;
+        }
+
+        .sec4-2img {
+            gap: 30px;
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            padding: 0px;
+        }
+
+        .x-1 {
+            background-color: rgb(25, 38, 91);
+            color: white;
+            padding: 83px;
+            height: 130px;
+            width: 100px;
+        }
+
+        .x-2 {
+            background-color: rgb(25, 38, 91);
+            color: white;
+            padding: 83px;
+            width: 200px;
+        }
+
+        .section-5 {
+            padding: 55px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .foot-head {
+            padding: 10px;
+            width: 400px;
+        }
+
+        .foot-but button {
+            border: none;
+            border-radius: 30px;
+            width: 250px;
+            padding: 22px;
+            color: white;
+            cursor: pointer;
+            background-color: rgb(122, 122, 122);
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 20px;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+        }
+
+        .containt-1 {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .containt-2 {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .containt-3 {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .inp {
+            border-radius: 30px;
+            padding: 5px;
+            background-color: rgb(207, 204, 204);
+
+        }
+
+        .inp input {
+            width: 320px;
+            background-color: rgb(207, 204, 204);
+            border-radius: 30px;
+            border: none;
+            padding: 10px;
+        }
+
+        .inp button {
+            cursor: pointer;
+            padding: 20px;
+            background-color: rgb(25, 38, 91);
+            color: white;
+            border-radius: 50%;
+            border: none;
+        }
+
+        .main-footer {
+            padding: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            gap: 240px;
+        }
+
+        .web-but {
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+        }
+
+        .bi-facebook {
+            padding: 10px;
+            border-radius: 50%;
+            background-color: rgba(153, 153, 153, 0.541);
+        }
+
+        .bi-twitter {
+            padding: 10px;
+            border-radius: 50%;
+            background-color: rgba(153, 153, 153, 0.541);
+
+        }
+
+        .bi-flower3 {
+            padding: 10px;
+            border-radius: 50%;
+            background-color: rgba(153, 153, 153, 0.541);
+
+        }
+
+        .flexpass:hover {
+            transform: translateY(-20px);
+            box-shadow: 12px 10px 10px 10px rgba(0, 0, 0, 0.2);
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="th">
+        <div class="heading">
+            <h1>upshift</h1>
+        </div>
+        <div class="content">
+            <div><a href="">personal</a></div>
+            <div><a href="">buisness</a></div>
+        </div>
+        <div class="center">
+            <div><a href="">about</a></div>
+            <div><a href="">pricing</a></div>
+            <div><a href="">FAQ</a></div>
+            <div><a href="">Contect us</a></div>
+        </div>
+        <div class="right">
+            <div><a href="">Log in</a></div>
+            <div class="join-now"><a href="">join now</a></div>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>just drive.<br>we'll do the rest.</h1>
+            <p>All-inclusive.usage-based car subscriptions</p>
+            <input type="text" placeholder="phone number"><button class="hero-button">Get started</button>
+        </div>
+        <div class="hero-image">X</div>
+    </div>
+    </div>
+    <div class="logo">
+        <div>
+            <h3>BUSINESS<br>INSIDER</h3>
+        </div>
+        <div>
+            <h3>WIRED</h3>
+        </div>
+        <div>
+            <h3>URBAN-X</h3>
+        </div>
+        <div>
+            <h3>METROPOLIS</h3>
+        </div>
+        <div>
+            <h3>CURBED</h3>
+        </div>
+    </div>
+    <div class="section-2">
+        <div class="1-content">
+            <div class="sec-img">X</div>
+            <div class="sl">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus placeat, dolorum vel nisi
+                ipsum magnam, quia dignissimos sed, voluptatibus nesciunt non delectus accusamus aut illum soluta labore
+                aperiam animi ex? Vel suscipit iste illo error incidunt eius sit, dolorem voluptates.
+                <div class="sl-img-parent">
+                    <div class="sl-img">X</div>
+                    <div class="star-parent">
+                        <div>Sam R.</div>
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <p>28 reviews at yelp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sr">
+            <span>1</span><span>About Us</span>
+            <h1>Let's make cities better</h1>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus dicta inventore sunt, nam impedit
+                reprehenderit laborum nihil, ad facilis in consequatur? Blanditiis nisi quibusdam maxime tempora, dicta
+                sint, nulla id, odio suscipit vel animi omnis in corporis voluptates ullam minus eum vero officiis hic
+                numquam fugiat! Ipsa, fugiat architecto. Vel commodi eius minima praesentium inventore ratione non ipsa
+                fuga nihil officiis quod est, perspiciatis blanditiis! Esse nobis fugit natus recusandae atque iure
+                minima impedit accusamus temporibus aspernatur magnam, facilis voluptas?</p>
+            <hr>
+            <div class="x-parent">
+                <div class="x">X</div>
+                <div>
+                </div>
+                <div class="x-content">
+                    <p>Interested in our values?</p>
+                    <h2>Learn more about the company </h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section-3">
+        <div class="intro">
+            <span>02 -------- How IT Works</span>
+            <h1>Simple and handy rental process</h1>
+        </div>
+        <div class="card-align">
+            <div class="intro-cards">
+                <p>Snow chains, Surf board rack, Key lock box,or <br>dog car seat hammock available upon request.</p>
+                <hr>
+                <div class="x-parent">
+                    <div class="x">X</div>
+                    <div>
+                    </div>
+                    <div class="x-content">
+                        <h2>Check the available accessoris </h2>
+                    </div>
+                </div>
+            </div>
+            <div class="intro-card2">
+                <p>Still Got questation? WE've probably covered <br>them allin the Help Center.</p>
+                <hr>
+                <div class="x-parent">
+                    <div class="x">X</div>
+                    <div>
+                    </div>
+                    <div class="x-content">
+                        <h2>Read Our FAQ</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="three-cards">
+        <div class="flexpass">
+            <h1>FlexPass</h1>
+            <p>Get 2 days/month</p>
+            <div class="money">
+                <span>$159</span>
+                <p>/month</p>
+            </div>
+            <hr>
+            <p>Not sure how you drive?<br>Get a magic button anytime you <br> need a car.</p>
+            <button class="cards-but">Start with Flexpass</button>
+            <h3>view plan details</h3>
+        </div>
+        <div class="flexpass">
+            <h1>Getaway</h1>
+            <p>Get 4 days/month</p>
+            <div class="money">
+                <span>$219</span>
+                <p>/month</p>
+            </div>
+            <hr>
+            <p>Get away up to once a week. <br>Your car is delivered and<br>disappears-like magic.
+            <p>
+                <button class="cards-but">Start with Getaway </button>
+            <h3>view plan details</h3>
+        </div>
+        <div class="flexpass">
+            <h1>Freedom</h1>
+            <p>Get 8 days/month</p>
+            <div class="money">
+                <span>$389</span>
+                <p>/month</p>
+            </div>
+            <hr>
+            <p>Gat a car up to twice a week.it's<br>freedom whenever you want it land <br> nop additional fees when you
+                don't.</p>
+            <button class="cards-but">Start with Freedom</button>
+            <h3>view plan details</h3>
+        </div>
+    </div><br><br>
+    <div class="section-4">
+        <div class="sec-4">
+            <p>05-------------The Car</p>
+            <h1>Always Drive an <br> Identical Prius</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae quod distinctio, ut voluptatum
+                suscipit quia vitae nisi sed? A eius doloribus amet sint nobis perspiciatis voluptatum sit quibusdam
+                veritatis modi omnis, maiores odit laborum officia. Labore aperiam architecto, maiores illo aliquam
+                corporis doloremque laborum aut, distinctio vero cum delectus officia.</p>
+        </div>
+        <div class="section-4img">
+            <div class="sec4-1img">
+                <div>x</div>
+            </div>
+            <div class="sec4-2img">
+                <div class="x-1">x</div>
+                <div class="x-2">x</div>
+            </div>
+        </div>
+    </div>
+    </div><br>
+    <div class="section-5">
+        <div class="foot-head">
+            <div>
+                <h1>Join instanly with $0 down<br>and get your car right now.</h1>
+            </div>
+        </div>
+        <div class="foot-but">
+            <button>get started</button>
+        </div>
+    </div>
+    </div>
+    <div class="footer">
+        <div class="containt-1">
+            <div>
+                <h2>product</h2>
+            </div>
+            <div><a href="#">personal</a></div>
+            <div><a href="#">Business</a></div>
+            <div><a href="#">pricing</a></div>
+            <div><a href="#">Log in</a></div>
+        </div>
+        <div class="containt-2">
+            <div>
+                <h2>Company</h2>
+            </div>
+            <div><a href="#">About</a></div>
+            <div><a href="#">Blog</a></div>
+            <div><a href="#">careers</a></div>
+            <div><a href="#">Contect us</a></div>
+        </div>
+        <div class="containt-3">
+            <div>
+                <h2>Help Center</h2>
+            </div>
+            <div><a href="#">FAQ</a></div>
+            <div><a href="#">Incusance</a></div>
+            <div><a href="#">Agreement</a></div>
+        </div>
+        <div class="containt-4">
+            <div>
+                <h2>stay in touch</h2>
+            </div>
+            <p>join our mailing list to get updates.We respect your privacy</p>
+            <div class="inp">
+                <input type="text" placeholder="Email address"><button>→</button>
+            </div>
+        </div>
+    </div><br>
+    <div class="main-footer">
+        <div>
+            <h1>upshift</h1>
+        </div>
+        <div>
+            <p>Copyright © 2019 Upshift,Inc.</p>
+        </div>
+        <div class="web-but"><i class="bi bi-facebook"></i><i class="bi bi-twitter"></i><i class="bi bi-flower3"></i>
+        </div>
+    </div>
+</body>
+
+</html>
