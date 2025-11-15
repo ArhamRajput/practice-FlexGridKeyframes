@@ -8,11 +8,10 @@
     <style>
         body {
             animation-name: body-change;
-            animation-duration:12s;
+            animation-duration: 12s;
             animation-iteration-count: infinite;
             background-color: rgba(214, 153, 22, 0.2);
         }
-
         .sun {
             display: flex;
         }
@@ -29,26 +28,26 @@
             animation-iteration-count: infinite;
             width: 250px;
             height: 250px;
-            background-color: rgb(214, 153, 22);
+            background:linear-gradient(#c49208,#df6f06);
             border-radius: 50%;
             box-shadow: 15px 10px 50px rgb(214, 153, 22),
-                       15px 30px 40px black;
+                         15px 30px 40px rgb(0, 0, 0);
         }
-
         @keyframes sun1 {
             0% {
                 transform: translate(10px);
-
+                
             }
-
+            
             25% {
                 box-shadow: 10px 10px 30px white;
-                background-color: rgb(201, 199, 196);
+                background:linear-gradient(#6b6a65,#ebe9e8);
                 transform: translate(1080px);
             }
-
+            
             50% {
-                background-color: rgb(201, 199, 196);
+                box-shadow: 10px 10px 30px white;
+                background:linear-gradient(#6b6a65,#ebe9e8);
                 transform: translate(10px);
             }
 
@@ -60,33 +59,34 @@
                 transform: translate(10px);
             }
         }
-        @keyframes body-change { 
+
+        @keyframes body-change {
             25% {
-                background-color:black;
+                background-color: black;
             }
 
             50% {
-             background-color:black;
+                background-color: black;
             }
 
             75% {
-             background-color:rgba(214, 153, 22,0.3);
+                background-color: rgba(214, 153, 22, 0.3);
             }
+
             100% {
-                background-color: rgba(214, 153, 22,0.3);
-                
-            }  
-                   
+                background-color: rgba(214, 153, 22, 0.3);
+
+            }
+
         }
     </style>
 </head>
 
 <body>
-    <div class="sun">
-        <div class="box">
-            <h1>Sun</h1>
+        <div class="sun">
+            <div class="box">            
+            </div>
         </div>
-    </div>
-</body>
+    </body>
 
 </html>
