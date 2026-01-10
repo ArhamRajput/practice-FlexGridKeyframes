@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,11 +8,15 @@
     <title>layout</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <style>
-        .th {
+        .th{
             display: flex;
-            align-items: center;
+            align-items:center;
             justify-content: space-between;
 
+        }
+        .th div{
+            display: flex;
+            align-items: center;
         }
 
         .content {
@@ -67,6 +72,9 @@
         }
 
         .hero-content input {
+            outline: none;
+            background-color: whitesmoke;
+            border-radius: 20px;
             border: none;
             width: 230px;
             padding: 10px;
@@ -77,6 +85,7 @@
         }
 
         .hero-button {
+            cursor: pointer;
             border: none;
             background-color: rgba(0, 0, 0, 0.5);
             border-radius: 50px;
@@ -116,7 +125,7 @@
         .sr {
             /* border: 1px solid black; */
             width: 450px;
-            padding: 10px;
+            padding: 100px;
 
         }
 
@@ -150,8 +159,14 @@
             font-size: 200px;
             background-color: rgba(110, 108, 108, 0.541);
         }
+        .sam{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
 
         .sl-img-parent {
+            align-items: center;
             display: flex;
             padding: 15px;
             justify-content: space-evenly;
@@ -160,7 +175,7 @@
         .sl-img {
             display: flex;
             justify-content: center;
-            align-content: center;
+            align-items: center;
             padding: 10px;
             border-radius: 50%;
             width: 40px;
@@ -232,12 +247,18 @@
 
         .section-4 {
             display: flex;
+            gap: 50px;
             background-color: rgba(0, 0, 0, 0.1);
         }
-
-        .sec-4 {
+        .sec-4{
             padding: 120px;
             width: 500px;
+        }
+
+        .sec-4 div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
         .section-4img {
@@ -248,21 +269,26 @@
         }
 
         .sec4-1img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             background-color: rgb(25, 38, 91);
             color: white;
             padding: 150px;
             width: 100px;
         }
-
         .sec4-2img {
             gap: 30px;
             display: flex;
             justify-items: center;
             align-items: center;
-            padding: 0px;
+            padding: 0;
         }
 
         .x-1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             background-color: rgb(25, 38, 91);
             color: white;
             padding: 83px;
@@ -271,6 +297,9 @@
         }
 
         .x-2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             background-color: rgb(25, 38, 91);
             color: white;
             padding: 83px;
@@ -280,6 +309,7 @@
         .section-5 {
             padding: 55px;
             display: flex;
+            align-items: center;
             justify-content: space-between;
         }
 
@@ -332,10 +362,11 @@
             border-radius: 30px;
             padding: 5px;
             background-color: rgb(207, 204, 204);
-
+            
         }
-
+        
         .inp input {
+            outline: none;
             width: 320px;
             background-color: rgb(207, 204, 204);
             border-radius: 30px;
@@ -355,6 +386,7 @@
         .main-footer {
             padding: 20px;
             display: flex;
+            align-items: center;
             justify-content: space-evenly;
             gap: 240px;
         }
@@ -369,17 +401,29 @@
             padding: 10px;
             border-radius: 50%;
             background-color: rgba(153, 153, 153, 0.541);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
         }
-
+        
         .bi-twitter {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             padding: 10px;
             border-radius: 50%;
             background-color: rgba(153, 153, 153, 0.541);
-
+            cursor: pointer;
+            
         }
-
+        
         .bi-flower3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             padding: 10px;
+            cursor: pointer;
             border-radius: 50%;
             background-color: rgba(153, 153, 153, 0.541);
 
@@ -449,8 +493,10 @@
                 <div class="sl-img-parent">
                     <div class="sl-img">X</div>
                     <div class="star-parent">
-                        <div>Sam R.</div>
-                        <div class="star">
+                        <div class="sam">
+                            <div>Sam R.</div>
+                        </div>
+                            <div class="star">
                             <i class="bi bi-star-fill"></i>
                             <i class="bi bi-star-fill"></i>
                             <i class="bi bi-star-fill"></i>
